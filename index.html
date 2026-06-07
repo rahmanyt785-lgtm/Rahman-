@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAHMAN  X VAI | PREMIUM STORE</title>
+    <!-- Tailwind CSS V4 -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- FontAwesome Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            background-color: #070814;
+        }
+        .glow-purple {
+            box-shadow: 0 0 20px rgba(147, 51, 234, 0.25);
+        }
+        .glow-green {
+            box-shadow: 0 0 20px rgba(16, 185, 129, 0.2);
+        }
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #070814;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #1e1b4b;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body class="text-gray-300 font-sans min-h-screen flex flex-col justify-between">
+
+    <!-- ========================================== -->
+    <!--            1. CUSTOMER STORE VIEW          -->
+    <!-- ========================================== -->
+    <div id="storeView" class="w-full">
+        <!-- Header -->
+        <header class="bg-[#0f1126] border-b border-purple-900/40 px-4 py-4 flex items-center justify-between sticky top-0 z-40 backdrop-blur-md bg-opacity-95">
+            <div class="flex items-center space-x-3">
+                <div class="w-10 h-10 rounded-xl bg-purple-600/20 border border-purple-500/40 flex items-center justify-center shadow-lg shadow-purple-500/10">
+                    <i class="fa-solid fa-shield-halved text-purple-400 text-xl animate-pulse"></i>
+                </div>
+                <div>
+                    <h1 class="text-xl font-black tracking-wider text-white" id="displayStoreName">BECON X PANEL</h1>
+                    <p class="text-[10px] text-purple-400 tracking-widest uppercase">Digital Experience</p>
+                </div>
+            </div>
+            <div class="flex items-center space-x-2">
+                <!-- Admin Gateway Button -->
+                <button onclick="showAdminLoginModal()" class="bg-purple-600/10 text-purple-400 border border-purple-500/30 p-2.5 rounded-xl hover:bg-purple-600 hover:text-white transition cursor-pointer duration-300" title="Admin Panel">
+                    <i class="fa-solid fa-lock-open text-sm"></i>
+                </button>
+                <button class="bg-[#171936] text-gray-400 p-2.5 rounded-xl border border-gray-800 hover:text-white transition cursor-pointer">
+                    <i class="fa-solid fa-gear text-sm"></i>
+                </button>
+            </div>
+        </header>
+
+        <!-- Dynamic Announcement Ticker -->
+        <div class="bg-gradient-to-r from-purple-950/40 via-slate-950 to-purple-950/40 border-b border-slate-900 py-2 px-4 overflow-hidden">
+            <div class="max-w-2xl mx-auto flex items-center space-x-2 text-xs">
+                <span class="bg-purple-600 text-white text-[9px] font-black uppercase px-1.5 py-0.5 rounded animate-bounce">NOTICE</span>
+                <p class="text-gray-400 truncate" id="displayNotice">Welcome to our new automated panel. Choose your client and context via secure gateways.</p>
+            </div>
+        </div>
+
+        <!-- Banner Container -->
+        <div class="p-4 max-w-2xl mx-auto">
+            <div class="w-full rounded-2xl overflow-hidden border border-purple-600/30 glow-purple relative bg-[#0f1126] h-48 flex flex-col justify-center items-center text-center p-6">
+                <div class="absolute inset-0 bg-gradient-to-r from-purple-900/30 via-slate-950/80 to-indigo-900/30 opacity-70"></div>
+                <div class="z-10">
+                    <h2 class="text-3xl font-black text-transparent bg-clip-text bg-gradient-to-r from-blue-400 via-purple-400 to-pink-400 tracking-wide uppercase" id="displayBannerTitle">BR MODS MOD MENU</h2>
+                    <p class="text-xs text-purple-300 mt-2 tracking-widest uppercase max-w-md mx-auto" id="displayBannerDesc">AIMKILL • SILENT AIMBOT • HEADSHOT HACK • GHOST MODE • ESP LOCATION</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Store Section -->
+        <main class="px-4 max-w-2xl mx-auto mt-2">
+            <h3 class="text-center text-sm font-black tracking-widest text-purple-400 uppercase mb-6 flex items-center justify-center space-x-2">
+                <span>—</span> <span id="displayCategory">NON ROOT PANEL</span> <span>—</span>
+            </h3>
+
+            <!-- Dynamic Products Container -->
+            <div id="productsGrid" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <!-- Products will be loaded here via JavaScript -->
+            </div>
+
+            <!-- Perks / Features Info Section -->
+            <div class="mt-10 space-y-3">
+                <div class="bg-[#0f1126] p-4 rounded-xl border border-slate-900 flex items-start space-x-3 transition duration-300 hover:border-purple-900/30">
+                    <div class="p-2 bg-purple-500/10 rounded-lg text-purple-400"><i class="fa-solid fa-shield-cat text-lg"></i></div>
+                    <div>
+                        <h4 class="text-sm font-bold text-white">Security Guaranteed</h4>
+                        <p class="text-xs text-gray-400">All our injection services are 100% safe, bypass-secured and updated.</p>
+                    </div>
+                </div>
+                <div class="bg-[#0f1126] p-4 rounded-xl border border-slate-900 flex items-start space-x-3 transition duration-300 hover:border-purple-900/30">
+                    <div class="p-2 bg-purple-500/10 rounded-lg text-purple-400"><i class="fa-solid fa-headset text-lg"></i></div>
+                    <div>
+                        <h4 class="text-sm font-bold text-white">24/7 Premium Support</h4>
+                        <p class="text-xs text-gray-400">Facing issues? Contact our support staff anytime via social handles.</p>
+                    </div>
+                </div>
+                <div class="bg-[#0f1126] p-4 rounded-xl border border-slate-900 flex items-start space-x-3 transition duration-300 hover:border-purple-900/30">
+                    <div class="p-2 bg-purple-500/10 rounded-lg text-purple-400"><i class="fa-solid fa-bolt text-lg"></i></div>
+                    <div>
+                        <h4 class="text-sm font-bold text-white">Instant API Delivery</h4>
+                        <p class="text-xs text-gray-400">Get your panel credentials or dynamic execution keys instantly post validation.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Social Media Icons Footer -->
+            <div class="flex justify-center space-x-4 mt-10 mb-6">
+                <a id="lnkTiktok" href="#" target="_blank" class="w-11 h-11 rounded-xl bg-[#0f1126] border border-slate-900 flex items-center justify-center text-gray-400 hover:text-white hover:border-purple-500 transition duration-300"><i class="fa-brands fa-tiktok text-lg"></i></a>
+                <a id="lnkFacebook" href="#" target="_blank" class="w-11 h-11 rounded-xl bg-[#0f1126] border border-slate-900 flex items-center justify-center text-gray-400 hover:text-white hover:border-purple-500 transition duration-300"><i class="fa-brands fa-facebook text-lg"></i></a>
+                <a id="lnkWhatsapp" href="#" target="_blank" class="w-11 h-11 rounded-xl bg-[#0f1126] border border-slate-900 flex items-center justify-center text-gray-400 hover:text-white hover:border-purple-500 transition duration-300"><i class="fa-brands fa-whatsapp text-lg"></i></a>
+                <a id="lnkTelegram" href="#" target="_blank" class="w-11 h-11 rounded-xl bg-[#0f1126] border border-slate-900 flex items-center justify-center text-gray-400 hover:text-white hover:border-purple-500 transition duration-300"><i class="fa-brands fa-telegram text-lg"></i></a>
+            </div>
+        </main>
+    </div>
+
+
+    <!-- ========================================== -->
+    <!--            2. ADMIN PANEL DASHBOARD        -->
+    <!-- ========================================== -->
+    <div id="adminView" class="w-full hidden">
+        <header class="bg-[#11132e] border-b border-emerald-900/40 px-4 py-4 flex items-center justify-between sticky top-0 z-40">
+            <div class="flex items-center space-x-2">
+                <div class="w-8 h-8 rounded-lg bg-emerald-500/10 border border-emerald-500/40 flex items-center justify-center">
+                    <i class="fa-solid fa-screwdriver-wrench text-emerald-400 text-sm"></i>
+                </div>
+                <h1 class="text-base font-black tracking-wider text-white">CORE CONTROL PANEL</h1>
+            </div>
+            <button onclick="exitAdminView()" class="bg-rose-600/20 text-rose-400 border border-rose-500/30 px-3 py-1.5 rounded-lg text-xs font-bold hover:bg-rose-600 hover:text-white transition cursor-pointer">
+                <i class="fa-solid fa-arrow-right-from-bracket mr-1"></i> Exit Admin
+            </button>
+        </header>
+
+        <main class="p-4 max-w-3xl mx-auto space-y-6">
+            
+            <!-- Global Configuration Form -->
+            <section class="bg-[#0f1126] border border-slate-900 rounded-2xl p-5 space-y-4">
+                <h3 class="text-sm font-bold text-emerald-400 border-b border-slate-900 pb-2 uppercase tracking-wider"><i class="fa-solid fa-globe mr-2"></i>Global Settings & Banner</h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-xs font-semibold text-gray-400 mb-1">Store Name</label>
+                        <input type="text" id="cfgStoreName" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-3 py-2.5 text-xs text-white focus:outline-none focus:border-emerald-500">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-gray-400 mb-1">Category Title</label>
+                        <input type="text" id="cfgCategory" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-3 py-2.5 text-xs text-white focus:outline-none focus:border-emerald-500">
+                    </div>
+                    <div class="sm:col-span-2">
+                        <label class="block text-xs font-semibold text-gray-400 mb-1">Announcement Notice</label>
+                        <input type="text" id="cfgNotice" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-3 py-2.5 text-xs text-white focus:outline-none focus:border-emerald-500">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-gray-400 mb-1">Banner Title</label>
+                        <input type="text" id="cfgBannerTitle" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-3 py-2.5 text-xs text-white focus:outline-none focus:border-emerald-500">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-gray-400 mb-1">Banner Specifications Description</label>
+                        <input type="text" id="cfgBannerDesc" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-3 py-2.5 text-xs text-white focus:outline-none focus:border-emerald-500">
+                    </div>
+                </div>
+            </section>
+
+            <!-- Social Links Management -->
+            <section class="bg-[#0f1126] border border-slate-900 rounded-2xl p-5 space-y-4">
+                <h3 class="text-sm font-bold text-emerald-400 border-b border-slate-900 pb-2 uppercase tracking-wider"><i class="fa-solid fa-share-nodes mr-2"></i>Social Gateway Contacts</h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-xs font-semibold text-gray-400 mb-1">WhatsApp API Link</label>
+                        <input type="text" id="cfgWhatsapp" placeholder="https://wa.me/..." class="w-full bg-slate-950 border border-slate-800 rounded-xl px-3 py-2.5 text-xs text-white focus:outline-none focus:border-emerald-500">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-gray-400 mb-1">Telegram Handle Link</label>
+                        <input type="text" id="cfgTelegram" placeholder="https://t.me/..." class="w-full bg-slate-950 border border-slate-800 rounded-xl px-3 py-2.5 text-xs text-white focus:outline-none focus:border-emerald-500">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-gray-400 mb-1">TikTok Profile Link</label>
+                        <input type="text" id="cfgTiktok" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-3 py-2.5 text-xs text-white focus:outline-none focus:border-emerald-500">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-gray-400 mb-1">Facebook Link</label>
+                        <input type="text" id="cfgFacebook" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-3 py-2.5 text-xs text-white focus:outline-none focus:border-emerald-500">
+                    </div>
+                </div>
+                <button onclick="saveGlobalConfig()" class="w-full bg-emerald-600 hover:bg-emerald-500 text-slate-950 font-black py-2.5 rounded-xl text-xs uppercase transition cursor-pointer">Save Configurations</button>
+            </section>
+
+            <!-- Add/Edit Product Structure -->
+            <section class="bg-[#0f1126] border border-slate-900 rounded-2xl p-5 space-y-4">
+                <h3 class="text-sm font-bold text-emerald-400 border-b border-slate-900 pb-2 uppercase tracking-wider"><i class="fa-solid fa-folder-plus mr-2"></i>Add / Register Product Menu Client</h3>
+                <form id="productForm" onsubmit="handleProductSubmit(event)" class="space-y-4">
+                    <input type="hidden" id="prodIndex" value="">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-xs font-semibold text-gray-400 mb-1">Product Name</label>
+                            <input type="text" id="prodName" required placeholder="e.g., DRIP CLIENT" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-3 py-2.5 text-xs text-white focus:outline-none focus:border-emerald-500">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-gray-400 mb-1">Base Price Label (৳)</label>
+                            <input type="number" id="prodPrice" required placeholder="e.g., 140" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-3 py-2.5 text-xs text-white focus:outline-none focus:border-emerald-500">
+                        </div>
+                        <div class="sm:col-span-2">
+                            <label class="block text-xs font-semibold text-gray-400 mb-1">Description Note</label>
+                            <input type="text" id="prodDesc" required placeholder="Freefire best non root panel menu inject module..." class="w-full bg-slate-950 border border-slate-800 rounded-xl px-3 py-2.5 text-xs text-white focus:outline-none focus:border-emerald-500">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-gray-400 mb-1">Tag Alpha (Comma Separated)</label>
+                            <input type="text" id="prodTag1" placeholder="headshot, aimbot" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-3 py-2.5 text-xs text-white focus:outline-none focus:border-emerald-500">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-gray-400 mb-1">Theme Color Preset</label>
+                            <select id="prodTheme" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-3 py-2.5 text-xs text-white focus:outline-none focus:border-emerald-500">
+                                <option value="emerald">Emerald Green Theme</option>
+                                <option value="amber">Amber Gold Theme</option>
+                                <option value="cyan">Cyan Blue Theme</option>
+                                <option value="rose">Rose Red Theme</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="flex space-x-2">
+                        <button type="submit" id="btnProdSubmit" class="flex-1 bg-purple-600 hover:bg-purple-500 text-white font-bold py-2.5 rounded-xl text-xs uppercase cursor-pointer">Register Product</button>
+                        <button type="button" onclick="resetProductForm()" class="bg-slate-800 text-gray-400 px-4 rounded-xl text-xs hover:text-white transition">Clear</button>
+                    </div>
+                </form>
+            </section>
+
+            <!-- Product Inventory Table -->
+            <section class="bg-[#0f1126] border border-slate-900 rounded-2xl p-5 space-y-4">
+                <h3 class="text-sm font-bold text-emerald-400 border-b border-slate-900 pb-2 uppercase tracking-wider"><i class="fa-solid fa-list-check mr-2"></i>Active Products Catalog</h3>
+                <div class="overflow-x-auto w-full">
+                    <table class="w-full text-left text-xs border-collapse">
+                        <thead>
+                            <tr class="border-b border-slate-900 text-gray-400">
+                                <th class="py-3 px-2">Name</th>
+                                <th class="py-3 px-2">Base Price</th>
+                                <th class="py-3 px-2">Theme</th>
+                                <th class="py-3 px-2 text-right">Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="adminInventoryTable">
+                            <!-- Items injection via js -->
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <!-- Footer Security Brand Label -->
+    <footer class="mt-auto border-t border-slate-950 py-4 text-center bg-[#070814]">
+        <p class="text-[10px] text-gray-600 tracking-wider">&copy; 2026 BECONX CORE PLATFORM LABS. ALL ARBITRARY RIGHTS RESERVED.</p>
+    </footer>
+
+
+    <!-- ========================================== -->
+    <!--            3. INTERACTIVE MODAL BOXES      -->
+    <!-- ========================================== -->
+
+    <!-- Admin Gateway Auth Password Modal -->
+    <div id="adminAuthModal" class="fixed inset-0 z-50 bg-black/80 backdrop-blur-md hidden items-center justify-center p-4">
+        <div class="bg-[#11132e] w-full max-w-sm rounded-2xl border border-slate-800 p-6 relative shadow-2xl">
+            <button onclick="closeAdminAuthModal()" class="absolute top-4 right-4 text-gray-500 hover:text-white cursor-pointer"><i class="fa-solid fa-xmark"></i></button>
+            <div class="text-center mb-5">
+                <div class="w-12 h-12 bg-purple-600/10 text-purple-400 rounded-full flex items-center justify-center mx-auto mb-2 border border-purple-500/20">
+                    <i class="fa-solid fa-fingerprint text-xl"></i>
+                </div>
+                <h3 class="text-white font-bold text-sm">Gatekeeper Authorization</h3>
+                <p class="text-[11px] text-gray-500 mt-0.5">Provide secure configuration key</p>
+            </div>
+            <div class="space-y-4">
+                <input type="password" id="adminPasskey" placeholder="Enter Admin Secret Password..." class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-xs text-white tracking-widest text-center focus:outline-none focus:border-purple-500">
+                <button onclick="verifyAdminKey()" class="w-full bg-purple-600 hover:bg-purple-500 text-white text-xs font-black py-3 rounded-xl uppercase tracking-wider transition cursor-pointer">Verify Token Access</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Customer Checkout Step Modal -->
+    <div id="checkoutModal" class="fixed inset-0 z-50 bg-black/85 backdrop-blur-sm hidden items-center justify-center p-4">
+        <div class="bg-[#0f1126] w-full max-w-sm rounded-2xl border border-purple-950/40 p-6 relative glow-purple">
+            <button onclick="closeCheckoutModal()" class="absolute top-4 right-4 text-gray-500 hover:text-white text-lg cursor-pointer"><i class="fa-solid fa-xmark"></i></button>
+            
+            <div class="flex items-center space-x-2 text-purple-400 font-bold mb-4">
+                <i class="fa-solid fa-basket-shopping"></i>
+                <span id="chkProdTitle" class="uppercase tracking-wide text-sm text-white">CLIENT INITIALIZING</span>
+            </div>
+
+            <!-- Steps Progress Node Tracker -->
+            <div class="flex items-center justify-center space-x-4 mb-6">
+                <div id="dot1" class="w-7 h-7 rounded-full bg-purple-600 text-white font-bold flex items-center justify-center text-xs">1</div>
+                <div id="lineConnector" class="h-0.5 w-12 bg-slate-900"></div>
+                <div id="dot2" class="w-7 h-7 rounded-full bg-slate-900 text-gray-500 font-bold flex items-center justify-center text-xs">2</div>
+            </div>
+
+            <!-- STEP 1 VIEW : VARIANT ENGINE -->
+            <div id="viewStep1" class="space-y-4">
+                <div>
+                    <label class="block text-[11px] font-bold text-gray-400 mb-1.5 uppercase tracking-wide">Select Plan Duration Variant</label>
+                    <select id="selVariant" class="w-full bg-slate-950 border border-slate-900 rounded-xl px-3 py-3 text-xs text-white focus:outline-none focus:border-purple-500">
+                        <!-- Options calculated dyn via js -->
+                    </select>
+                </div>
+                <div>
+                    <label class="block text-[11px] font-bold text-gray-400 mb-1.5 uppercase tracking-wide">License Key Instance Quantity</label>
+                    <div class="flex items-center bg-slate-950 border border-slate-900 rounded-xl px-3 py-2 w-32 justify-between">
+                        <button onclick="mutateQty(-1)" class="text-gray-400 hover:text-white px-2 font-black cursor-pointer text-base">-</button>
+                        <span id="valQty" class="text-xs font-bold text-white">1</span>
+                        <button onclick="mutateQty(1)" class="text-gray-400 hover:text-white px-2 font-black cursor-pointer text-base">+</button>
+                    </div>
+                </div>
+                <button onclick="forwardToStep2()" class="w-full bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-black py-3 rounded-xl mt-4 transition cursor-pointer flex items-center justify-center space-x-2 text-xs uppercase tracking-wider">
+                    <span>Proceed to Gateway</span> <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                </button>
+            </div>
+
+            <!-- STEP 2 VIEW : COMMUNICATIONS NETWORKS -->
+            <div id="viewStep2" class="hidden space-y-4">
+                <p class="text-center text-[10px] text-gray-400 font-bold uppercase tracking-widest">Select Access Handshake Channel</p>
+                <div class="grid grid-cols-3 gap-2">
+                    <a id="gateWhatsapp" href="#" target="_blank" class="bg-emerald-600/10 border border-emerald-500/20 text-emerald-400 hover:bg-emerald-600 hover:text-white transition font-bold p-3 rounded-xl text-center flex flex-col items-center justify-center space-y-1">
+                        <i class="fa-brands fa-whatsapp text-lg"></i>
+                        <span class="text-[9px]">WhatsApp</span>
+                    </a>
+                    <a id="gateTelegram" href="#" target="_blank" class="bg-sky-500/10 border border-sky-500/20 text-sky-400 hover:bg-sky-500 hover:text-white transition font-bold p-3 rounded-xl text-center flex flex-col items-center justify-center space-y-1">
+                        <i class="fa-brands fa-telegram text-lg"></i>
+                        <span class="text-[9px]">Telegram</span>
+                    </a>
+                    <a id="gateImo" href="#" class="bg-amber-500/10 border border-amber-500/20 text-amber-400 hover:bg-amber-500 hover:text-white transition font-bold p-3 rounded-xl text-center flex flex-col items-center justify-center space-y-1">
+                        <i class="fa-solid fa-message text-lg"></i>
+                        <span class="text-[9px]">Imo Link</span>
+                    </a>
+                </div>
+                
+                <div class="relative py-2 flex items-center justify-center">
+                    <span class="absolute left-0 right-0 h-px bg-slate-900"></span>
+                    <span class="relative bg-[#0f1126] px-3 text-[9px] font-bold text-gray-600 uppercase tracking-widest">Local Instant Payment</span>
+                </div>
+
+                <button onclick="triggerPaymentAlert('Bkash')" class="w-full bg-gradient-to-r from-pink-600 to-rose-600 text-white font-black py-3 rounded-xl transition cursor-pointer flex items-center justify-center space-x-2 text-xs tracking-wider uppercase shadow-lg shadow-pink-600/10">
+                    <i class="fa-solid fa-wallet text-xs"></i>
+                    <span>বিকাশ গেটওয়ে সিস্টেম</span>
+                </button>
+                <button onclick="backwardToStep1()" class="w-full bg-slate-900 text-gray-500 font-bold py-2 rounded-xl mt-2 text-[10px] hover:text-white transition cursor-pointer uppercase tracking-wider">Back to Configuration</button>
+            </div>
+
+        </div>
+    </div>
+
+
+    <!-- ========================================== -->
+    <!--            4. OPERATIONS LOGIC LAYER       -->
+    <!-- ========================================== -->
+    <script>
+        // Default Storage Initializations Mock Data
+        const DEFAULT_CONFIG = {
+            storeName: "BECON X PANEL",
+            category: "NON ROOT PANEL",
+            notice: "Welcome to our new automated panel. Choose your client and context via secure gateways.",
+            bannerTitle: "BR MODS MOD MENU",
+            bannerDesc: "AIMKILL • SILENT AIMBOT • HEADSHOT HACK • GHOST MODE • ESP LOCATION",
+            linkWhatsapp: "https://wa.me/8801700000000",
+            linkTelegram: "https://t.me/yourusername",
+            linkTiktok: "https://tiktok.com",
+            linkFacebook: "https://facebook.com",
+            adminKey: "admin123" // পাসওয়ার্ড চেঞ্জ করার সুবিধা
+        };
+
+        const DEFAULT_PRODUCTS = [
+            { name: "DRIP CLIENT", basePrice: 140, desc: "Freefire best non root panel framework configuration module.", tags: "headshot, location", theme: "emerald" },
+            { name: "PRIME HOOK", basePrice: 130, desc: "Pato team framework custom compilation structural matrix.", tags: "Easy install, non-root", theme: "amber" },
+            { name: "HG CHEAT", basePrice: 130, desc: "Android custom system automation execution level interface layer.", tags: "aimbot, fast", theme: "cyan" }
+        ];
+
+        // State Machine Engines
+        let sysConfig = JSON.parse(localStorage.getItem('sys_config')) || DEFAULT_CONFIG;
+        let sysProducts = JSON.parse(localStorage.getItem('sys_products')) || DEFAULT_PRODUCTS;
+        let activeCheckoutProduct = null;
+        let checkoutQty = 1;
+
+        // Initialization Pipeline
+        window.addEventListener('DOMContentLoaded', () => {
+            syncStateToUI();
+        });
+
+        // Sync Framework
+        function syncStateToUI() {
+            // Customer Dashboard Updates
+            document.getElementById('displayStoreName').innerText = sysConfig.storeName;
+            document.getElementById('displayCategory').innerText = sysConfig.category;
+            document.getElementById('displayNotice').innerText = sysConfig.notice;
+            document.getElementById('displayBannerTitle').innerText = sysConfig.bannerTitle;
+            document.getElementById('displayBannerDesc').innerText = sysConfig.bannerDesc;
+
+            // Anchor links configurations
+            document.getElementById('lnkTiktok').href = sysConfig.linkTiktok;
+            document.getElementById('lnkFacebook').href = sysConfig.linkFacebook;
+            document.getElementById('lnkWhatsapp').href = sysConfig.linkWhatsapp;
+            document.getElementById('lnkTelegram').href = sysConfig.linkTelegram;
+
+            // Compile Store Grid Card Framework
+            const grid = document.getElementById('productsGrid');
+            grid.innerHTML = '';
+
+            sysProducts.forEach((prod, index) => {
+                let themeBorder = "border-slate-900";
+                let themeText = "text-purple-400";
+                let themeBadge = "bg-purple-500/10 text-purple-400 border-purple-500/20";
+                let themeGlowGrad = "from-purple-950/20 to-slate-950";
+
+                if (prod.theme === 'emerald') {
+                    themeText = "text-emerald-400"; themeBadge = "bg-emerald-500/10 text-emerald-400 border-emerald-500/20"; themeGlowGrad = "from-emerald-950/20 to-slate-950";
+                } else if (prod.theme === 'amber') {
+                    themeText = "text-amber-400"; themeBadge = "bg-amber-500/10 text-amber-400 border-amber-500/20"; themeGlowGrad = "from-amber-950/20 to-slate-950";
+                } else if (prod.theme === 'cyan') {
+                    themeText = "text-cyan-400"; themeBadge = "bg-cyan-500/10 text-cyan-400 border-cyan-500/20"; themeGlowGrad = "from-cyan-950/20 to-slate-950";
+                } else if (prod.theme === 'rose') {
+                    themeText = "text-rose-400"; themeBadge = "bg-rose-500/10 text-rose-400 border-rose-500/20"; themeGlowGrad = "from-rose-950/20 to-slate-950";
+                }
+
+                // Render structure element array
+                let tagMarkup = prod.tags.split(',').map(t => `<span class="bg-slate-950 border border-slate-900 text-gray-500 text-[9px] px-2 py-0.5 rounded font-medium">${t.trim()}</span>`).join('');
+
+                grid.innerHTML += `
+                    <div class="bg-[#0f1126] border ${themeBorder} rounded-2xl p-4 flex flex-col justify-between transition duration-300 hover:border-slate-800">
+                        <div>
+                            <div class="flex items-center justify-between mb-3">
+                                <div class="flex items-center space-x-2 ${themeText} font-black text-xs tracking-wider">
+                                    <i class="fa-brands fa-android text-sm"></i>
+                                    <span>${prod.name}</span>
+                                </div>
+                                <span class="text-[9px] font-bold px-2 py-0.5 rounded-full border ${themeBadge}">✓ Verified</span>
+                            </div>
+                            <div class="w-full h-28 bg-gradient-to-br ${themeGlowGrad} rounded-xl mb-3 flex flex-col items-center justify-center border border-slate-900/60 p-3">
+                                <span class="${themeText} font-black text-sm tracking-widest">${prod.name}</span>
+                                <span class="text-[9px] text-gray-600 font-mono tracking-widest mt-1">ENGINE v2.6.4</span>
+                            </div>
+                            <p class="text-[11px] text-gray-400 leading-relaxed mb-2">${prod.desc}</p>
+                            <div class="flex flex-wrap gap-1 mb-4">${tagMarkup}</div>
+                        </div>
+                        <div>
+                            <div class="text-[11px] text-gray-500 mb-2">From <span class="text-emerald-400 font-extrabold text-base">৳${prod.basePrice}</span></div>
+                            <div class="grid grid-cols-4 gap-2">
+                                <button onclick="triggerPointerAlert('${prod.name}')" class="bg-amber-600/10 text-amber-400 border border-amber-500/20 rounded-xl py-2.5 text-center cursor-pointer hover:bg-amber-600/20 transition"><i class="fa-solid fa-hand-point-right text-xs"></i></button>
+                                <button onclick="initializeCheckout(${index})" class="col-span-3 bg-purple-600 hover:bg-purple-500 text-white font-bold rounded-xl py-2.5 text-xs tracking-wider uppercase transition cursor-pointer shadow-md shadow-purple-600/10">Buy Option</button>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            });
+        }
+
+        // Action Notifications Intermediary
+        function triggerPointerAlert(pName) {
+            alert(`Premium Option Highlighted: ${pName}. Click 'Buy Option' button to configure structural duration licenses.`);
+        }
+
+        // Checkout State Machines Handles
+        function initializeCheckout(productIndex) {
+            activeCheckoutProduct = sysProducts[productIndex];
+            checkoutQty = 1;
+            document.getElementById('chkProdTitle').innerText = activeCheckoutProduct.name;
+            document.getElementById('valQty').innerText = checkoutQty;
+            
+            // Generate Pricing Matrix Variants Dynamically Based on Multipliers
+            const base = activeCheckoutProduct.basePrice;
+            const selectNode = document.getElementById('selVariant');
+            selectNode.innerHTML = `
+                <option value="${base}" selected>1 DAY LICENSE - ৳${base}</option>
+                <option value="${Math.round(base * 2.85)}">3 DAYS LICENSE - ৳${Math.round(base * 2.85)}</option>
+                <option value="${Math.round(base * 4.25)}">7 DAYS LICENSE - ৳${Math.round(base * 4.25)}</option>
+                <option value="${Math.round(base * 6.42)}">15 DAYS LICENSE - ৳${Math.round(base * 6.42)}</option>
+                <option value="${Math.round(base * 9.27)}">30 DAYS LICENSE - ৳${Math.round(base * 9.27)}</option>
+            `;
+
+            document.getElementById('checkoutModal').style.display = 'flex';
+            backwardToStep1();
+        }
+
+        function closeCheckoutModal() {
+            document.getElementById('checkoutModal').style.display = 'none';
+        }
+
+        function mutateQty(amount) {
+            checkoutQty += amount;
+            if (checkoutQty < 1) checkoutQty = 1;
+            document.getElementById('valQty').innerText = checkoutQty;
+        }
+
+        function forwardToStep2() {
+            document.getElementById('viewStep1').classList.add('hidden');
+            document.getElementById('viewStep2').classList.remove('hidden');
+            document.getElementById('dot2').className = "w-7 h-7 rounded-full bg-purple-600 text-white font-bold flex items-center justify-center text-xs";
+            document.getElementById('lineConnector').className = "h-0.5 w-12 bg-purple-600";
+
+            // Configure dynamic payload parameters to contact intents
+            const selectedVal = document.getElementById('selVariant').value;
+            const textPayload = encodeURIComponent(`Hello BeconX, I wish to purchase ${checkoutQty}x instance(s) of ${activeCheckoutProduct.name}. Calculated aggregate checkout amount value is ৳${selectedVal * checkoutQty}. Please verify license allocation setup node.`);
+            
+            document.getElementById('gateWhatsapp').href = `${sysConfig.linkWhatsapp}?text=${textPayload}`;
+            document.getElementById('gateTelegram').href = `${sysConfig.linkTelegram}`;
+        }
+
+        function backwardToStep1() {
+            document.getElementById('viewStep1').classList.remove('hidden');
+            document.getElementById('viewStep2').classList.add('hidden');
+            document.getElementById('dot2').className = "w-7 h-7 rounded-full bg-slate-900 text-gray-500 font-bold flex items-center justify-center text-xs";
+            document.getElementById('lineConnector').className = "h-0.5 w-12 bg-slate-900";
+        }
+
+        function triggerPaymentAlert(gateway) {
+            const val = document.getElementById('selVariant').value;
+            alert(`[${gateway} API Engine]: Total payable structural price: ৳${val * checkoutQty}. Standard integrated payload execution initialized.`);
+        }
+
+
+        // ==========================================
+        //         ADMIN CORE SECURITY & LOGIC
+        // ==========================================
+        function showAdminLoginModal() {
+            document.getElementById('adminPasskey').value = '';
+            document.getElementById('adminAuthModal').style.display = 'flex';
+        }
+
+        function closeAdminAuthModal() {
+            document.getElementById('adminAuthModal').style.display = 'none';
+        }
+
+        function verifyAdminKey() {
+            const inputKey = document.getElementById('adminPasskey').value;
+            if (inputKey === sysConfig.adminKey) {
+                closeAdminAuthModal();
+                switchToAdminDashboard();
+            } else {
+                alert('Access Security Exception: Invalid Secret Passkey Token.');
+            }
+        }
+
+        function switchToAdminDashboard() {
+            document.getElementById('storeView').classList.add('hidden');
+            document.getElementById('adminView').classList.remove('hidden');
+            
+            // Populate Config Fields Inputs Fields Elements
+            document.getElementById('cfgStoreName').value = sysConfig.storeName;
+            document.getElementById('cfgCategory').value = sysConfig.category;
+            document.getElementById('cfgNotice').value = sysConfig.notice;
+            document.getElementById('cfgBannerTitle').value = sysConfig.bannerTitle;
+            document.getElementById('cfgBannerDesc').value = sysConfig.bannerDesc;
+            document.getElementById('cfgWhatsapp').value = sysConfig.linkWhatsapp;
+            document.getElementById('cfgTelegram').value = sysConfig.linkTelegram;
+            document.getElementById('cfgTiktok').value = sysConfig.linkTiktok;
+            document.getElementById('cfgFacebook').value = sysConfig.linkFacebook;
+
+            renderAdminInventory();
+        }
+
+        function exitAdminView() {
+            document.getElementById('adminView').classList.add('hidden');
+            document.getElementById('storeView').classList.remove('hidden');
+            syncStateToUI();
+        }
+
+        function saveGlobalConfig() {
+            sysConfig.storeName = document.getElementById('cfgStoreName').value;
+            sysConfig.category = document.getElementById('cfgCategory').value;
+            sysConfig.notice = document.getElementById('cfgNotice').value;
+            sysConfig.bannerTitle = document.getElementById('cfgBannerTitle').value;
+            sysConfig.bannerDesc = document.getElementById('cfgBannerDesc').value;
+            sysConfig.linkWhatsapp = document.getElementById('cfgWhatsapp').value;
+            sysConfig.linkTelegram = document.getElementById('cfgTelegram').value;
+            sysConfig.linkTiktok = document.getElementById('cfgTiktok').value;
+            sysConfig.linkFacebook = document.getElementById('cfgFacebook').value;
+
+            localStorage.setItem('sys_config', JSON.stringify(sysConfig));
+            alert('Global control matrix system parameters saved and updated!');
+        }
+
+        // Inventory Management Functions
+        function renderAdminInventory() {
+            const tbody = document.getElementById('adminInventoryTable');
+            tbody.innerHTML = '';
+
+            sysProducts.forEach((prod, index) => {
+                tbody.innerHTML += `
+                    <tr class="border-b border-slate-900 text-gray-300">
+                        <td class="py-3 px-2 font-bold text-white">${prod.name}</td>
+                        <td class="py-3 px-2">৳${prod.basePrice}</td>
+                        <td class="py-3 px-2 text-purple-400 capitalize">${prod.theme}</td>
+                        <td class="py-3 px-2 text-right space-x-1">
+                            <button onclick="editProduct(${index})" class="bg-blue-600/20 text-blue-400 border border-blue-500/20 px-2 py-1 rounded hover:bg-blue-600 hover:text-white transition cursor-pointer text-[10px]">Edit</button>
+                            <button onclick="deleteProduct(${index})" class="bg-rose-600/20 text-rose-400 border border-rose-500/20 px-2 py-1 rounded hover:bg-rose-600 hover:text-white transition cursor-pointer text-[10px]">Delete</button>
+                        </td>
+                    </tr>
+                `;
+            });
+        }
+
+        function handleProductSubmit(e) {
+            e.preventDefault();
+            const index = document.getElementById('prodIndex').value;
+            const newProd = {
+                name: document.getElementById('prodName').value.toUpperCase(),
+                basePrice: parseInt(document.getElementById('prodPrice').value),
+                desc: document.getElementById('prodDesc').value,
+                tags: document.getElementById('prodTag1').value,
+                theme: document.getElementById('prodTheme').value
+            };
+
+            if (index === "") {
+                // Add Mode
+                sysProducts.push(newProd);
+            } else {
+                // Edit Mode
+                sysProducts[parseInt(index)] = newProd;
+            }
+
+            localStorage.setItem('sys_products', JSON.stringify(sysProducts));
+            resetProductForm();
+            renderAdminInventory();
+            alert('Product catalog matrix registry structure committed successfully!');
+        }
+
+        function editProduct(index) {
+            const prod = sysProducts[index];
+            document.getElementById('prodIndex').value = index;
+            document.getElementById('prodName').value = prod.name;
+            document.getElementById('prodPrice').value = prod.basePrice;
+            document.getElementById('prodDesc').value = prod.desc;
+            document.getElementById('prodTag1').value = prod.tags;
+            document.getElementById('prodTheme').value = prod.theme;
+            
+            document.getElementById('btnProdSubmit').innerText = "Update Registered Target Product";
+        }
+
+        function deleteProduct(index) {
+            if (confirm("Are you sure you want to completely drop this item element entity?")) {
+                sysProducts.splice(index, 1);
+                localStorage.setItem('sys_products', JSON.stringify(sysProducts));
+                renderAdminInventory();
+            }
+        }
+
+        function resetProductForm() {
+            document.getElementById('productForm').reset();
+            document.getElementById('prodIndex').value = "";
+            document.getElementById('btnProdSubmit').innerText = "Register Product";
+        }
+    </script>
+</body>
+</html>
